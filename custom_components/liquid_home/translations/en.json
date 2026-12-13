@@ -1,0 +1,1 @@
+{ "config": { "step": { "user": { "title": "Liquid Home", "description": "Adds the Liquid Home dashboard to the sidebar." } }, "abort": { "single_instance_allowed": "Liquid Home is already set up." } } }

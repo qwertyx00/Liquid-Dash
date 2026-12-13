@@ -1,0 +1,1 @@
+{ "config": { "step": { "user": { "title": "Liquid Home", "description": "Fügt das Liquid-Home-Dashboard als Seitenleisten-Eintrag hinzu." } }, "abort": { "single_instance_allowed": "Liquid Home ist bereits eingerichtet." } } }
